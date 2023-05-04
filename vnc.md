@@ -2,7 +2,7 @@ This is totally stolen from Andy Chappell. (and inspired by Dom Brailsford)
 
 # Server-side (i.e. the SCRTP) setup
 
-Copy [this file](https://github.com/imawby/Warwick-Group/blob/master/vncserver) to the ssh machine. It's just a script, so you can save it wherever you like (I'll assume you created ~/vnc/ and copied it there).
+Copy [this file](https://github.com/imawby/HELP/blob/main/vncserver) to the ssh machine. It's just a script, so you can save it wherever you like (I'll assume you created ~/vnc/ and copied it there).
 
 Next, run
 
