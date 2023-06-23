@@ -181,7 +181,7 @@ uploaded: /tmp/vt_dune_Analysis_imawby to POMS server
 uploaded: /tmp/x509up_voms_dune_Analysis_imawby to POMS server
 ```
 
-You *may* be prompted to do a CILogon authenticationn and will see something like this instead:
+You *may* be prompted to do a CILogon authentication and will see something like this instead:
 
 ```
 Attempting OIDC authentication with https://htvaultprod.fnal.gov:8200
